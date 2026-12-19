@@ -2,6 +2,12 @@
 	"name": "b13/tag",
 	"type": "typo3-cms-extension",
 	"description": "Manage tags in TYPO3 Core",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=tag",
+	"support": {
+		"docs": "https://github.com/b13/tag#readme",
+		"source": "https://github.com/b13/tag",
+		"issues": "https://github.com/b13/tag/issues"
+	},
 	"license": "GPL-2.0-or-later",
 	"config": {
 		"allow-plugins": {
